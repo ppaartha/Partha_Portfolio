@@ -26,7 +26,9 @@ const About = () => {
             LangGraph multi-agent workflows for tenant after-hours scheduling,
             real-time fault inspection (FDD), live telemetry MCP tools, Neo4j
             knowledge graphs, and site-grounded RAG. Alongside Optiify, I train
-            YOLOv8 with SAHI for{" "}
+            YOLO26 with SAHI for symbol detection and counting on large
+            construction drawings, and an EfficientNet model for legend
+            classification in{" "}
             <a
               href="https://www.quantiify.ai/"
               target="_blank"
@@ -34,9 +36,8 @@ const About = () => {
               className="about__link"
             >
               Quantiify
-            </a>{" "}
-            to detect legends and count symbols on high-resolution construction
-            drawings. Previously at REVE Systems, I built enterprise RAG
+            </a>
+            . Previously at REVE Systems, I built enterprise RAG
             chatbots for{" "}
             <a
               href="https://www.revechat.com/"

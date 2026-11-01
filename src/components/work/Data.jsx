@@ -35,7 +35,7 @@ export const projectData = [
     title: "Quantiify",
     category: "company",
     link: "https://www.quantiify.ai/",
-    description: "AI takeoff from CAD/PDF drawings. YOLOv8 with SAHI detects legends and counts electrical, plumbing and civil symbols on large construction plans without missing small objects."
+    description: "AI takeoff from CAD/PDF drawings. Trained YOLO26 with SAHI for symbol detection and counting on large construction drawings, and an EfficientNet model for legend classification."
   },
   {
     id: 4,

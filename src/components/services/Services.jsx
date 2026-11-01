@@ -94,7 +94,9 @@ const Services = () => {
             <li className="services__item">
               <i className="uil uil-check-circle services__item-icon"></i>
               <p className="services__info">
-                Trained YOLOv8 with SAHI for{" "}
+                Trained YOLO26 with SAHI for symbol detection and counting on
+                large construction drawings, and an EfficientNet model for
+                legend classification in{" "}
                 <a
                   href="https://www.quantiify.ai/"
                   target="_blank"
@@ -102,9 +104,8 @@ const Services = () => {
                   className="services__link"
                 >
                   Quantiify
-                </a>{" "}
-                to detect legends and count symbols on large construction
-                drawings without missing small objects.
+                </a>
+                .
               </p>
             </li>
           </ul>
