@@ -116,6 +116,16 @@ const Header = () => {
               </a>
             </li>
             <li className="nav__item">
+              <a
+                href="#research"
+                className={activeSection === "research" ? "nav__link active-nav" : "nav__link"}
+                onClick={() => handleLinkClick("research")}
+              >
+                <i className="uil uil-flask nav__icon"></i>
+                Research
+              </a>
+            </li>
+            <li className="nav__item">
               <a 
                 href="#projects" 
                 className={activeSection === "projects" ? "nav__link active-nav" : "nav__link"}
