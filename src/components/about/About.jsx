@@ -22,10 +22,14 @@ const About = () => {
             >
               Optiify
             </a>
-            , an AI CoPilot for smart building operations and HVAC governance—developing
+            , an AI CoPilot for smart building operations and HVAC governance
+            across buildings in Australia—developing
             LangGraph multi-agent workflows for tenant after-hours scheduling,
             real-time fault inspection (FDD), live telemetry MCP tools, Neo4j
-            knowledge graphs, and site-grounded RAG. Alongside Optiify, I train
+            knowledge graphs, and site-grounded RAG. I also built an automated
+            evaluation workflow that benchmarks the copilot's tool routing,
+            argument extraction and multi-turn conversations, with
+            BERTScore/ROUGE-L answer scoring. Alongside Optiify, I train
             YOLO26 with SAHI for symbol detection and counting on large
             construction drawings, and an EfficientNet model for legend
             classification in{" "}
@@ -80,9 +84,10 @@ const About = () => {
             forecast multi-horizon sales and inventory demand based on product
             categories, seasonal trends, and store sales reports, alongside a
             CatVTON virtual try-on. I also have experience fine-tuning LLMs using
-            PEFT (LoRA/QLoRA) on Bengali health data, as well as developing
-            custom Model Context Protocol (MCP) tools for agent tool calling and
-            database integrations.
+            PEFT (LoRA/QLoRA) on Bengali health data. In a separate project, I
+            built custom Model Context Protocol (MCP) tools that let AI
+            agents search customers, place orders and query a PostgreSQL
+            database.
           </p>
           <p className="about__description">
             My research focuses on Bangla speech recognition. I contributed to

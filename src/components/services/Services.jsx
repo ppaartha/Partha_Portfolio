@@ -38,7 +38,7 @@ const Services = () => {
             <li className="services__item">
               <i className="uil uil-check-circle services__item-icon"></i>
               <p className="services__info">
-                Built a multi-agent system using LangGraph for{" "}
+                Built a LangGraph multi-agent system for the{" "}
                 <a
                   href="https://www.optiify.ai/"
                   target="_blank"
@@ -49,46 +49,49 @@ const Services = () => {
                 </a>{" "}
                 copilot so building managers can automate after-hours HVAC
                 governance, enabling plain-language tenant self-scheduling,
-                automated usage logging and cost-leak prevention alongside
-                real-time fault inspection of HVAC systems.
+                usage logging and cost-leak prevention alongside real-time
+                fault and issue management.
               </p>
             </li>
             <li className="services__item">
               <i className="uil uil-check-circle services__item-icon"></i>
               <p className="services__info">
-                Designed tool-calling workflows (booking, FDD, work orders,
-                building context) with FastAPI, DynamoDB and InfluxDB instead
+                Designed tool-calling workflows (booking, FDD issues, reports,
+                building context) with FastAPI, PostgreSQL and InfluxDB instead
                 of stuffing raw building data into the prompt.
               </p>
             </li>
             <li className="services__item">
               <i className="uil uil-check-circle services__item-icon"></i>
               <p className="services__info">
-                Built an automated evaluation pipeline with test cases to
-                benchmark agent tool routing precision, argument extraction and
-                multi-turn workflows across FDD, booking and RAG tools.
+                Built an automated evaluation pipeline benchmarking tool routing
+                precision, argument extraction and multi-turn workflows, with
+                format-aware BERTScore/ROUGE-L answer scoring.
               </p>
             </li>
             <li className="services__item">
               <i className="uil uil-check-circle services__item-icon"></i>
               <p className="services__info">
-                Implemented an MCP agent for live point-condition time series:
-                catalog lookup in DynamoDB, per-point Influx queries and
-                prompt-led date windows.
+                Modelled the HVAC equipment hierarchy as a Neo4j knowledge graph
+                (APOC, full-text search) and built a live point-condition
+                time-series tool (MCP agent) with per-point InfluxDB queries
+                over LLM-mapped date windows.
               </p>
             </li>
             <li className="services__item">
               <i className="uil uil-check-circle services__item-icon"></i>
               <p className="services__info">
-                Built a Neo4j knowledge graph of HVAC equipment hierarchy, with
-                APOC/full-text tools so the agent can search and traverse.
+                Added document RAG (Qdrant vector DB) over building functional
+                documents to ground fault explanations in site-specific
+                knowledge.
               </p>
             </li>
             <li className="services__item">
               <i className="uil uil-check-circle services__item-icon"></i>
               <p className="services__info">
-                Added document RAG over building functional docs and onboarding
-                FAQs to ground fault explanations in site-specific knowledge.
+                Cut multi-turn token cost by ~45% by compacting chat history and
+                dropping checkpoint accumulation, with per-query token tracking
+                and a guard against repeated tool-call loops.
               </p>
             </li>
             <li className="services__item">

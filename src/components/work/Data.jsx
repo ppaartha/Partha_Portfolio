@@ -19,7 +19,7 @@ export const projectData = [
     title: "Optiify",
     category: "company",
     link: "https://www.optiify.ai/",
-    description: "AI CoPilot for building operations. LangGraph agents, a Neo4j equipment graph and RAG over site docs let teams book after-hours access, inspect HVAC faults and ask equipment questions in plain language."
+    description: "AI CoPilot for building operations. LangGraph multi-agent tool-calling over PostgreSQL and InfluxDB, a Neo4j equipment graph and Qdrant RAG over site docs let teams book after-hours access, manage HVAC faults and ask equipment questions in plain language."
   },
   {
     id: 1,
